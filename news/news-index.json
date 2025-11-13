@@ -1,0 +1,26 @@
+[
+  {
+    "id": "2024-03-15-nuevo-equipo-directivo",
+    "title": "Nuevo Equipo Directivo de CODATIE 2024",
+    "date": "2024-03-15",
+    "school": "Universidad de Granada",
+    "excerpt": "Se ha constituido el nuevo equipo directivo de CODATIE para el periodo 2024-2026, con representación de diversas escuelas de toda España.",
+    "tags": ["institucional", "equipo directivo", "elecciones"]
+  },
+  {
+    "id": "2024-02-10-reunion-ordinaria",
+    "title": "Reunión Ordinaria de Directores - Febrero 2024",
+    "date": "2024-02-10",
+    "school": "",
+    "excerpt": "La conferencia celebró su reunión ordinaria en la que se trataron temas de matriculación, planes de estudio y estrategias de promoción de las titulaciones.",
+    "tags": ["reunión", "planes de estudio", "matriculación"]
+  },
+  {
+    "id": "2024-01-20-olimpiada-2024",
+    "title": "Convocatoria Olimpiada de Ingeniería 2024",
+    "date": "2024-01-20",
+    "school": "",
+    "excerpt": "CODATIE convoca la nueva edición de la Olimpiada 'Ingeniería en la Edificación: Construyendo con Ingenio' para estudiantes de secundaria y bachillerato.",
+    "tags": ["olimpiada", "estudiantes", "divulgación"]
+  }
+]

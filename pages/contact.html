@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacto - CODATIE">
+    <title>Contacto - CODATIE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght=400;500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-info {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-info h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .contact-info p {
+            margin-bottom: 0.5rem;
+            line-height: 1.8;
+        }
+
+        .contact-info a {
+            color: var(--primary-color);
+            word-break: break-all;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-md);
+            max-width: 600px;
+            margin: 3rem auto 0;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid var(--border-color);
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .form-note {
+            background: var(--bg-light);
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--secondary-color);
+            margin-top: 2rem;
+        }
+
+        .form-note p {
+            margin-bottom: 0.5rem;
+            color: var(--text-medium);
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>CODATIE</h1>
+                    <p class="subtitle">Conferencia de Directores de Arquitectura Técnica e Ingeniería de Edificación</p>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="about.html">CODATIE</a></li>
+                    <li><a href="schools.html">Escuelas</a></li>
+                    <li><a href="news.html">Actualidad</a></li>
+                    <li><a href="olimpiada.html">Olimpiada</a></li>
+                    <li><a href="contact.html" class="active">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 3rem 0;">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Contacto</h2>
+                <p>Ponte en contacto con nosotros</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Contact Information -->
+            <section>
+                <h2 style="text-align: center; margin-bottom: 2rem;">Información de Contacto</h2>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>📍 Dirección</h3>
+                        <p>
+                            Avda. Juan de Herrera, nº 6<br>
+                            Ciudad Universitaria<br>
+                            28040 Madrid<br>
+                            España
+                        </p>
+                    </div>
+
+                    <div class="contact-info">
+                        <h3>📧 Correo Electrónico</h3>
+                        <p>
+                            General: <a href="mailto:info@codatie.es">info@codatie.es</a><br>
+                            Olimpiada: <a href="mailto:olimpiada@codatie.es">olimpiada@codatie.es</a><br>
+                            Secretaría: <a href="mailto:secretaria@codatie.es">secretaria@codatie.es</a>
+                        </p>
+                    </div>
+
+                    <div class="contact-info">
+                        <h3>🌐 Web y Redes</h3>
+                        <p>
+                            Web: <a href="https://www.codatie.es" target="_blank">www.codatie.es</a><br>
+                            Para consultas sobre escuelas miembro, visite la <a href="schools.html">sección de Escuelas</a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Form -->
+            <section>
+                <h2 style="text-align: center; margin-top: 4rem; margin-bottom: 1rem;">Formulario de Contacto</h2>
+                <p style="text-align: center; max-width: 600px; margin: 0 auto 2rem;">
+                    Utilice este formulario para enviarnos sus consultas, sugerencias o solicitudes de información.
+                </p>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre completo *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo electrónico *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="institution">Institución / Centro educativo</label>
+                        <input type="text" id="institution" name="institution">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Asunto *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Seleccione un asunto</option>
+                            <option value="general">Consulta general</option>
+                            <option value="olimpiada">Olimpiada de Ingeniería</option>
+                            <option value="membership">Información sobre membresía</option>
+                            <option value="collaboration">Propuesta de colaboración</option>
+                            <option value="press">Prensa y comunicación</option>
+                            <option value="other">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensaje *</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar mensaje</button>
+
+                    <div class="form-note">
+                        <p><strong>Nota:</strong> Este es un formulario de ejemplo. Para implementar el envío real de correos, necesitará configurar un servicio de backend o utilizar un servicio de terceros como Formspree, EmailJS, o similar.</p>
+                        <p>Alternativamente, puede configurar el formulario para que abra el cliente de correo del usuario con los datos pre-rellenados.</p>
+                    </div>
+                </form>
+            </section>
+
+            <!-- FAQ or Additional Info -->
+            <section style="margin-top: 4rem;">
+                <h2 style="text-align: center; margin-bottom: 2rem;">Preguntas Frecuentes</h2>
+
+                <div class="objectives-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                    <div class="objective-card">
+                        <h3>¿Cómo puedo unirme a CODATIE?</h3>
+                        <p>Los miembros de CODATIE son directores de Escuelas o Facultades que imparten titulaciones oficiales de Arquitectura Técnica o Ingeniería de Edificación. Contacte con nosotros para más información sobre el proceso de adhesión.</p>
+                    </div>
+
+                    <div class="objective-card">
+                        <h3>¿Organizan eventos abiertos?</h3>
+                        <p>Sí, organizamos diversos eventos como la Olimpiada de Ingeniería, congresos de investigación y jornadas de innovación docente. Consulte la sección de <a href="news.html">Actualidad</a> para conocer los próximos eventos.</p>
+                    </div>
+
+                    <div class="objective-card">
+                        <h3>¿Dónde puedo estudiar estas titulaciones?</h3>
+                        <p>En la <a href="schools.html">sección de Escuelas</a> encontrará el listado completo de centros universitarios que imparten titulaciones de Arquitectura Técnica e Ingeniería de Edificación en España.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CODATIE</h3>
+                    <p>Conferencia de Directores de Arquitectura Técnica e Ingeniería de Edificación de España</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="about.html">Sobre CODATIE</a></li>
+                        <li><a href="schools.html">Escuelas</a></li>
+                        <li><a href="news.html">Actualidad</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>Avda. Juan de Herrera, nº 6<br>Ciudad Universitaria<br>Madrid, España</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CODATIE. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Simple form handler (opens default email client)
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const institution = document.getElementById('institution').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+
+            const mailtoLink = `mailto:info@codatie.es?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(
+                `Nombre: ${name}\nEmail: ${email}\nInstitución: ${institution}\n\nMensaje:\n${message}`
+            )}`;
+
+            window.location.href = mailtoLink;
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "ETS Ingeniería de Edificación",
+    "university": "Universidad de Granada",
+    "location": "Granada",
+    "website": "https://etsie.ugr.es"
+  },
+  {
+    "name": "ETS Arquitectura",
+    "university": "Universidad Politécnica de Madrid",
+    "location": "Madrid",
+    "website": "https://etsam.upm.es"
+  },
+  {
+    "name": "Escuela Politécnica Superior de Edificación",
+    "university": "Universidad Politécnica de Madrid",
+    "location": "Madrid",
+    "website": "https://epseb.upm.es"
+  },
+  {
+    "name": "ETS Ingeniería de Edificación",
+    "university": "Universidad Politécnica de Valencia",
+    "location": "Valencia",
+    "website": "https://www.upv.es"
+  },
+  {
+    "name": "ETS Arquitectura",
+    "university": "Universidad de Sevilla",
+    "location": "Sevilla",
+    "website": "https://etsa.us.es"
+  },
+  {
+    "name": "Escuela Politécnica Superior",
+    "university": "Universidad de Alicante",
+    "location": "Alicante",
+    "website": "https://eps.ua.es"
+  },
+  {
+    "name": "ETS Arquitectura",
+    "university": "Universitat Politècnica de Catalunya",
+    "location": "Barcelona",
+    "website": "https://etsab.upc.edu"
+  },
+  {
+    "name": "Escuela Politécnica Superior",
+    "university": "Universidad CEU San Pablo",
+    "location": "Madrid",
+    "website": "https://www.uspceu.com"
+  },
+  {
+    "name": "Escuela de Arquitectura",
+    "university": "Universidad de Castilla-La Mancha",
+    "location": "Cuenca",
+    "website": "https://www.uclm.es"
+  },
+  {
+    "name": "ETS Ingeniería de Edificación",
+    "university": "Universidad de A Coruña",
+    "location": "A Coruña",
+    "website": "https://www.udc.es"
+  }
+]

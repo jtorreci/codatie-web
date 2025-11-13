@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Noticias y actualidad de CODATIE">
+    <title>Actualidad - CODATIE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>CODATIE</h1>
+                    <p class="subtitle">Conferencia de Directores de Arquitectura Técnica e Ingeniería de Edificación</p>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="about.html">CODATIE</a></li>
+                    <li><a href="schools.html">Escuelas</a></li>
+                    <li><a href="news.html" class="active">Actualidad</a></li>
+                    <li><a href="olimpiada.html">Olimpiada</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 3rem 0;">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Actualidad</h2>
+                <p>Últimas noticias y novedades de CODATIE</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <section class="latest-news">
+                <div id="allNewsContainer" class="news-grid">
+                    <!-- News will be loaded dynamically -->
+                    <div class="loading">Cargando noticias...</div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CODATIE</h3>
+                    <p>Conferencia de Directores de Arquitectura Técnica e Ingeniería de Edificación de España</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="about.html">Sobre CODATIE</a></li>
+                        <li><a href="schools.html">Escuelas</a></li>
+                        <li><a href="news.html">Actualidad</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>Avda. Juan de Herrera, nº 6<br>Ciudad Universitaria<br>Madrid, España</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CODATIE. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/markdown-parser.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

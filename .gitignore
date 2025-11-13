@@ -1,0 +1,43 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.bak
+*.cache
+
+# Node.js (si se añade en el futuro)
+node_modules/
+package-lock.json
+
+# Build (si se añade en el futuro)
+dist/
+build/
+
+# Backups locales
+backup/
+*.backup
+
+# Credenciales y tokens (NUNCA subir a Git)
+*.token
+*.key
+*.pem
+.env
+.env.local
+.env.production
+credentials.json
+secrets.json
+github_token.txt
+*.secret

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Escuelas miembro de CODATIE">
+    <title>Escuelas - CODATIE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .schools-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .school-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .school-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .school-name {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .school-university {
+            font-size: 1rem;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .school-location {
+            font-size: 0.9rem;
+            color: var(--text-medium);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .school-link {
+            margin-top: 1rem;
+            display: inline-block;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>CODATIE</h1>
+                    <p class="subtitle">Conferencia de Directores de Arquitectura Técnica e Ingeniería de Edificación</p>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="about.html">CODATIE</a></li>
+                    <li><a href="schools.html" class="active">Escuelas</a></li>
+                    <li><a href="news.html">Actualidad</a></li>
+                    <li><a href="olimpiada.html">Olimpiada</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero hero-schools">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Escuelas Miembro</h2>
+                <p>Centros universitarios que forman parte de CODATIE</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <section>
+                <p style="text-align: center; font-size: 1.125rem; max-width: 800px; margin: 0 auto 3rem;">
+                    CODATIE agrupa a las principales escuelas y facultades de España que imparten titulaciones de Arquitectura Técnica e Ingeniería de Edificación.
+                </p>
+
+                <div id="schoolsContainer" class="schools-list">
+                    <!-- Schools will be loaded here -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CODATIE</h3>
+                    <p>Conferencia de Directores de Arquitectura Técnica e Ingeniería de Edificación de España</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="about.html">Sobre CODATIE</a></li>
+                        <li><a href="schools.html">Escuelas</a></li>
+                        <li><a href="news.html">Actualidad</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>Avda. Juan de Herrera, nº 6<br>Ciudad Universitaria<br>Madrid, España</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CODATIE. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Parse CSV data
+        function parseCSV(text) {
+            const lines = text.trim().split('\n');
+            const headers = lines[0].split(',');
+            const schools = [];
+
+            for (let i = 1; i < lines.length; i++) {
+                const values = lines[i].split(',');
+                const school = {};
+
+                headers.forEach((header, index) => {
+                    school[header.trim()] = values[index] ? values[index].trim() : '';
+                });
+
+                schools.push(school);
+            }
+
+            return schools;
+        }
+
+        // Load schools data
+        document.addEventListener('DOMContentLoaded', async function() {
+            const container = document.getElementById('schoolsContainer');
+
+            try {
+                const response = await fetch('../data/schools.csv');
+                if (!response.ok) {
+                    throw new Error('No se pudo cargar el listado de escuelas');
+                }
+
+                const csvText = await response.text();
+                const schools = parseCSV(csvText);
+
+                // Sort schools alphabetically by name
+                schools.sort((a, b) => a.name.localeCompare(b.name));
+
+                // Render schools
+                schools.forEach(school => {
+                    const card = document.createElement('div');
+                    card.className = 'school-card';
+
+                    card.innerHTML = `
+                        <div class="school-name">${school.name}</div>
+                        <div class="school-university">${school.university}</div>
+                        <div class="school-location">📍 ${school.location}</div>
+                        ${school.website ? `<a href="${school.website}" target="_blank" class="school-link">Visitar web →</a>` : ''}
+                    `;
+
+                    container.appendChild(card);
+                });
+
+            } catch (error) {
+                console.error('Error loading schools:', error);
+                container.innerHTML = '<p class="loading">No se pudo cargar el listado de escuelas.</p>';
+            }
+        });
+    </script>
+</body>
+</html>

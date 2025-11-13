@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CODATIE - Conferencia de Directores de Escuelas de Arquitectura Técnica e Ingeniería de Edificación de España">
+    <meta name="keywords" content="CODATIE, Arquitectura Técnica, Ingeniería de Edificación, España, Universidad">
+    <title>CODATIE - Inicio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>CODATIE</h1>
+                    <p class="subtitle">Conferencia de Directores de Arquitectura Técnica e Ingeniería de Edificación</p>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="pages/about.html">CODATIE</a></li>
+                    <li><a href="pages/schools.html">Escuelas</a></li>
+                    <li><a href="pages/news.html">Actualidad</a></li>
+                    <li><a href="pages/olimpiada.html">Olimpiada</a></li>
+                    <li><a href="pages/contact.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Promoviendo la excelencia en la formación de Arquitectura Técnica e Ingeniería de Edificación</h2>
+                <p>La Conferencia de Directores y Directoras de Centros Universitarios que imparten titulaciones del ámbito de la Arquitectura Técnica y la Edificación</p>
+                <div class="hero-buttons">
+                    <a href="pages/about.html" class="btn btn-primary">Conócenos</a>
+                    <a href="pages/schools.html" class="btn btn-secondary">Escuelas Miembro</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Objetivos Section -->
+            <section class="objectives">
+                <h2>Nuestros Objetivos</h2>
+                <div class="objectives-grid">
+                    <div class="objective-card">
+                        <div class="icon">🎓</div>
+                        <h3>Calidad Educativa</h3>
+                        <p>Promover la mejora continua en la calidad de la enseñanza universitaria en el ámbito de la Arquitectura Técnica y la Edificación.</p>
+                    </div>
+                    <div class="objective-card">
+                        <div class="icon">🤝</div>
+                        <h3>Coordinación</h3>
+                        <p>Coordinar planes de estudio y fomentar la cooperación entre las distintas escuelas y centros universitarios.</p>
+                    </div>
+                    <div class="objective-card">
+                        <div class="icon">🏗️</div>
+                        <h3>Promoción Profesional</h3>
+                        <p>Mejorar la imagen social y profesional de la Arquitectura Técnica y la Ingeniería de Edificación.</p>
+                    </div>
+                    <div class="objective-card">
+                        <div class="icon">🔬</div>
+                        <h3>Investigación</h3>
+                        <p>Impulsar la investigación y la innovación en el sector de la edificación y la construcción.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Technology Banner -->
+            <section class="tech-banner">
+                <div class="container">
+                    <div class="tech-banner-content">
+                        <h2>Innovación y Tecnología en la Edificación</h2>
+                        <p>CODATIE impulsa la transformación digital del sector con BIM, sostenibilidad e innovación tecnológica</p>
+                        <a href="pages/about.html" class="btn btn-primary">Descubre más</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Latest News Section -->
+            <section class="latest-news">
+                <div class="section-header">
+                    <h2>Últimas Noticias</h2>
+                    <a href="pages/news.html" class="view-all">Ver todas →</a>
+                </div>
+                <div id="newsContainer" class="news-grid">
+                    <!-- News will be loaded dynamically -->
+                    <div class="loading">Cargando noticias...</div>
+                </div>
+            </section>
+
+            <!-- Collaboration Section -->
+            <section class="collaboration-banner">
+                <div class="container">
+                    <div class="collaboration-content">
+                        <h2>Construyendo el Futuro Juntos</h2>
+                        <p>Red colaborativa de escuelas comprometidas con la excelencia académica y profesional</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stats Section -->
+            <section class="stats">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" id="schoolsCount">20+</div>
+                        <div class="stat-label">Escuelas Miembro</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">1</div>
+                        <div class="stat-label">Red Nacional</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Compromiso con la Calidad</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CODATIE</h3>
+                    <p>Conferencia de Directores de Arquitectura Técnica e Ingeniería de Edificación de España</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="pages/about.html">Sobre CODATIE</a></li>
+                        <li><a href="pages/schools.html">Escuelas</a></li>
+                        <li><a href="pages/news.html">Actualidad</a></li>
+                        <li><a href="pages/contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>Avda. Juan de Herrera, nº 6<br>Ciudad Universitaria<br>Madrid, España</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CODATIE. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
